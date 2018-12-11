@@ -1,1 +1,1 @@
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![](https://app.codeship.com/projects/38a30650-df75-0136-15e5-1e5920a9c93f/status?branch=master)
